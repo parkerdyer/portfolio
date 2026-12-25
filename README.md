@@ -22,8 +22,8 @@ A sleek, responsive portfolio website built with **Astro**, **React**, and **Tai
 ### Installation
 
 ```bash
-git clone https://github.com/parkerdyer/portfolio-2025.git
-cd portfolio-2025
+git clone https://github.com/parkerdyer/portfolio.git
+cd portfolio
 
 # Install dependencies
 npm install

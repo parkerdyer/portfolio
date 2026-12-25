@@ -1,5 +1,5 @@
 {
-  "name": "portfolio-2025",
+  "name": "portfolio",
   "type": "module",
   "version": "0.0.1",
   "description": "Parker's portfolio website built with Astro and React.",
@@ -7,7 +7,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/parkerdyer/portfolio-2025"
+    "url": "https://github.com/parkerdyer/portfolio"
   },
   "engines": {
     "node": ">=22.23.4"
