@@ -72,27 +72,39 @@ export const skills = {
 
 export const projects = [
   {
-    title: "Blog Website",
-    github: "https://github.com/parkerdyer/catastrophic-works",
+    title: "Embers",
+    link: "https://www.trackembers.com",
+    linkType: "website",
+    image: "/embers-preview.png",
+    imageAlt: "Embers preview showing a five-day writing streak",
+    description: ["A word count tracker for writers."],
+  },
+  {
+    title: "Blog",
+    link: "https://github.com/parkerdyer/catastrophic-works",
+    linkType: "github",
+    image: "/catastrophic-works-preview.png",
+    imageAlt: "Catastrophic Works preview showing a blog post",
     description: [
       "A personal blog website built with Gatsby for content management.",
       "Features a clean, responsive design.",
-      "Deployed on Netlify for fast and reliable access.",
     ],
   },
   {
-    title: "Ransom Note Generator",
-    github: "https://github.com/parkerdyer/ransom-note-generator",
+    title: "Frontispiece",
+    link: "https://github.com/parkerdyer/frontispiece",
+    linkType: "github",
     description: [
-      "A ransom note generator that creates a unique ransom note from a given text input.",
-      "Built with React class components and CSS.",
+      "A bookshelf app for readers to track their reading history.",
+      "Built with NestJS and PostgreSQL.",
     ],
   },
   {
-    title: "Body Systems Interactive Map",
-    github: "https://github.com/parkerdyer/body-systems-interactive-map",
+    title: "Roost",
+    link: "https://github.com/parkerdyer/roost",
+    linkType: "github",
     description: [
-      "Created a body systems interactive map for educational purposes.",
+      "A full-stack blog platform with a NestJS, GraphQL, and Prisma API plus a React and TypeScript frontend.",
     ],
   },
 ];
