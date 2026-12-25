@@ -60,6 +60,14 @@ export const education = [
     ],
   },
 ];
+
+export const certifications = [
+  {
+    name: "Claude Certified Architect – Foundations (CCAR-F)",
+    date: "December 2026",
+  },
+];
+
 export const skills = {
   programmingLanguages: ["JavaScript", "TypeScript"],
   frontendDevelopment: ["React", "Next.js", "HTML", "CSS/SCSS"],

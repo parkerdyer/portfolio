@@ -1,4 +1,8 @@
-import { communityInvolvement, languages } from "@/lib/data";
+import {
+  certifications,
+  communityInvolvement,
+  languages,
+} from "@/lib/data";
 import MotionWrapper from "./MotionWrapper";
 import { GlassCard } from "./ui/glass-card";
 
@@ -25,6 +29,22 @@ export default function AdditionalInformation() {
                 <h4 className="font-medium">{language.language}</h4>
                 <p className="text-xs text-muted-foreground mb-1">
                   {language.level}
+                </p>
+              </GlassCard>
+            </MotionWrapper>
+          ))}
+        </div>
+        <h3 className="text-xl font-bold mt-6">📜 Certifications</h3>
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+          {certifications.map((certification, index) => (
+            <MotionWrapper
+              key={certification.name}
+              delay={index * 0.1}
+            >
+              <GlassCard className="p-4 dark:border-purple-500/10 hover:border-purple-500/30 transition-all duration-300 flex flex-col h-full">
+                <h4 className="font-medium">{certification.name}</h4>
+                <p className="text-xs text-muted-foreground mb-1">
+                  {certification.date}
                 </p>
               </GlassCard>
             </MotionWrapper>
