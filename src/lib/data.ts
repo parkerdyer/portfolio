@@ -13,11 +13,12 @@ export const personalInfo = {
 
 export const workExperience = [
   {
-    company: "WillowTree Digital Canada",
+    company: "TELUS Digital (formerly WillowTree)",
     location: "Vancouver, BC",
     position: "Senior Software Engineer",
     period: "Jan 2022 - Present",
     achievements: [
+      "Continued in the same role following TELUS Digital's acquisition of WillowTree.",
       "Selected as part of the Launch Crew to help open the Vancouver office.",
       "Led a team of five web engineers and two test engineers on the development of a design system for a Fortune 500 client, unifying their brand across web properties.",
       "Implemented online payment for a client, allowing users to make secure transactions directly on their website.",
