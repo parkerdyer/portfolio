@@ -16,7 +16,7 @@ A sleek, responsive portfolio website built with **Astro**, **React**, and **Tai
 
 ### Prerequisites
 
-- Node.js (v18+ recommended)
+- Node.js 26 (LTS; minimum supported version: 22.23.4)
 - npm / yarn / bun
 
 ### Installation
